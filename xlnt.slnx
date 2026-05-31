@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="xlnt/xlnt.vcxproj" Id="8a783b92-a2c6-43e1-8a09-90e5063f520d" />
+</Solution>
